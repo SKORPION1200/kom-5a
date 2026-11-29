@@ -45,6 +45,14 @@ For a short walkthrough, see [Getting started](docs/getting-started.md). If you 
 
 Find the official web, iOS and Android entry points in [Apps and official links](docs/apps.md). For an article or a presentation about KOM-5A, browse the [image gallery](media/README.md), the [French and English presentation kit](media/press-kit.md), and the [welcome email examples](campaigns/welcome/README.md).
 
+## Follow KOM-5A
+
+Discover publishing ideas, community stories and platform updates. Join through the official web and app links above.
+
+[Instagram](https://www.instagram.com/kom5acom/) · [Facebook Page](https://www.facebook.com/profile.php?id=61596533561210) · [Pinterest](https://www.pinterest.com/kom5a2025kom5a/) · [LinkedIn Page](https://www.linkedin.com/company/110088159/) · [YouTube](https://www.youtube.com/@Kom-5a-p2y/) · [TikTok](https://www.tiktok.com/@k5a.officielle/)
+
+[Founder Ahmed Abdelli on X](https://x.com/AhmedK5a)
+
 ## About this repository
 
 This is KOM-5A's **public project documentation**. It gives people a clear entry point to the platform, explains the boundaries of K5A and provides a place to suggest corrections to these documents. It does not contain the production application, user data or internal planning material.
